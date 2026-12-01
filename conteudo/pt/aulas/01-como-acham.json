@@ -136,8 +136,8 @@
       "titulo": "Para ir além",
       "links": [
         {"t": "Guia do Google: otimizaçêo para recursos de IA (inglês)", "href": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide", "icone": "lupa"},
-        {"t": "Método ARCKHÉSEO: guia de uso", "href": "https://linnoff88-dev.github.io/ "icone": "lista"},
-        {"t": "Página do vídeo ARCKHÉSEO na prática", "href": "https://linnoff88-dev.github.io/ "icone": "video"},
+        {"t": "Método ARCKHÉSEO: guia de uso", "href": "https://linnoff88-dev.github.io/arckhe-formacao-arckheseo-fundacao-v72/ "icone": "lista"},
+        {"t": "Página do vídeo ARCKHÉSEO na prática", "href": "https://linnoff88-dev.github.io/arckhe-formacao-arckheseo-fundacao-v72/ "icone": "video"},
         {"t": "Área ARCKHÉSEO no Eventos", "href": "https://eventos.ARCKHÉ.pro/ARCKHÉseo/", "icone": "camadas"}
       ]
     }
